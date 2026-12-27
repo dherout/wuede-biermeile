@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "runners": [
+    { "id": "runner-0001", "alias": "Läufer:in 1" }
+  ],
+  "beers": [
+    { "id": "beer-sample-maerzen", "name": "Beispiel-Märzen", "brewery": "Demo-Brauerei", "style": "Märzen", "abv": 5.2, "volumeMl": 500, "container": "can" },
+    { "id": "beer-sample-helles", "name": "Beispiel-Helles", "brewery": "Demo-Brauerei", "style": "Helles", "abv": 5.0, "volumeMl": 500, "container": "bottle" },
+    { "id": "beer-sample-pils", "name": "Beispiel-Pils", "brewery": "Andere Demo-Brauerei", "style": "Pils", "abv": 5.1, "volumeMl": 330, "container": "bottle" }
+  ],
+  "runs": []
+}
